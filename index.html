@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>APEX AUTO // Estética Automotiva de Alta Precisão & Detailing</title>
+  <meta name="description" content="Atelier especializado em correção de pintura, vitrificação cerâmica e proteção PPF para supercarros e veículos de alta performance.">
+  
+  <!-- Preload hero poster and fonts -->
+  <link rel="preload" as="image" href="assets/bmw-poster.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+  <!-- Ambient Light Glow Effect -->
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="brand-logo" aria-label="APEX AUTO Página Inicial">
+        <span class="logo-mark">▲</span>
+        <span class="logo-text">APEX<span class="accent-dot">AUTO</span></span>
+      </a>
+
+      <nav class="nav-links" id="navMenu">
+        <a href="#hero" class="nav-link active">Início</a>
+        <a href="#services" class="nav-link">Serviços</a>
+        <a href="#comparison" class="nav-link">Espelhamento</a>
+        <a href="#protocol" class="nav-link">Protocolo</a>
+        <a href="#contact" class="nav-link">Atelier</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- WhatsApp Primary CTA in Nav -->
+        <a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20um%20or%C3%A7amento%20exclusivo%20para%20est%C3%A9tica%20automotiva%20na%20Apex%20Auto." 
+           target="_blank" 
+           rel="noopener noreferrer" 
+           class="btn-nav-whatsapp"
+           aria-label="Agendar via WhatsApp">
+          <svg class="icon-whatsapp" viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.007c.106.005.249-.04.39.299.144.347.491 1.2.534 1.288.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.353.101.173.45 1.411 1.633 2.164.385.245.708.347.953.426.245.079.467.068.643.043.227-.033.723-.296.824-.582.101-.286.101-.531.072-.582-.029-.051-.116-.087-.245-.152z"/>
+          </svg>
+          <span>Agendar Serviço</span>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir menu de navegação" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section with BMW Video -->
+  <section class="hero-section" id="hero">
+    <!-- Background BMW Video Container -->
+    <div class="video-wrapper">
+      <video 
+        id="heroVideo"
+        class="hero-video" 
+        autoplay 
+        muted 
+        loop 
+        playsinline
+        preload="auto"
+        poster="assets/bmw-poster.jpg"
+        aria-label="BMW M3 de alta performance em movimento">
+        <source src="assets/bmw-hero.mp4" type="video/mp4">
+        <source src="bmw-hero.mp4" type="video/mp4">
+        Seu navegador não suporta a reprodução de vídeo em HTML5.
+      </video>
+
+      <!-- Luxury Dark Gradients Overlays -->
+      <div class="hero-overlay-dark" aria-hidden="true"></div>
+      <div class="hero-overlay-vignette" aria-hidden="true"></div>
+    </div>
+
+    <!-- Hero Content Overlay -->
+    <div class="hero-content-container">
+      <div class="hero-main-content">
+        <!-- Category Badge -->
+        <div class="hero-badge reveal-item">
+          <span class="badge-dot"></span>
+          <span class="badge-text">AUTOMOTIVE CARE & PERFORMANCE</span>
+        </div>
+
+        <!-- Main Big Typography Headline -->
+        <h1 class="hero-title reveal-item">
+          Precision care.<br>
+          <span class="hero-title-highlight">Peak performance.</span>
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="hero-subtitle reveal-item">
+          Correção cirúrgica de pintura, vitrificação cerâmica de alta densidade e proteção PPF invisível para supercarros e veículos de alta performance.
+        </p>
+
+        <!-- CTA Action Buttons -->
+        <div class="hero-actions reveal-item">
+          <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20t%C3%A9cnica%20para%20o%20meu%20ve%C3%ADculo." 
+             target="_blank" 
+             rel="noopener noreferrer" 
+             class="btn-primary-red">
+            <span class="btn-ripple"></span>
+            <svg class="icon-btn-whatsapp" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.007c.106.005.249-.04.39.299.144.347.491 1.2.534 1.288.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.353.101.173.45 1.411 1.633 2.164.385.245.708.347.953.426.245.079.467.068.643.043.227-.033.723-.296.824-.582.101-.286.101-.531.072-.582-.029-.051-.116-.087-.245-.152z"/>
+            </svg>
+            <span>Agendar Atendimento</span>
+          </a>
+
+          <a href="#services" class="btn-secondary-link">
+            <span>Explorar Serviços</span>
+            <svg class="icon-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Controls & HUD on Hero (Cinema Mode & Sound Toggle) -->
+      <div class="hero-hud-controls">
+        <button id="btnFocusMode" class="hud-btn" title="Modo Cinema (Foco no Carro)" aria-label="Ativar Modo Cinema">
+          <svg class="hud-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+            <path d="M15 3h6v6M9 21H3v-6M21 15v6h-6M3 9V3h6"/>
+          </svg>
+          <span class="hud-text">Foco no Carro</span>
+        </button>
+
+        <button id="btnSoundToggle" class="hud-btn" title="Alternar Áudio" aria-label="Mutar ou desmutar vídeo">
+          <span class="equalizer-bars" aria-hidden="true">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </span>
+          <span class="hud-text" id="soundStatusText">Áudio Mudo</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Bottom Hero Ticker Pillars (Styled matching the reference image) -->
+    <div class="hero-bottom-ticker">
+      <div class="ticker-container">
+        <a href="#services" class="ticker-item">
+          <span class="ticker-num">01</span>
+          <span class="ticker-label">Correção & Nivelamento</span>
+        </a>
+        <div class="ticker-separator"></div>
+        <a href="#services" class="ticker-item">
+          <span class="ticker-num">02</span>
+          <span class="ticker-label">Vitrificação Cerâmica 9H</span>
+        </a>
+        <div class="ticker-separator"></div>
+        <a href="#services" class="ticker-item">
+          <span class="ticker-num">03</span>
+          <span class="ticker-label">PPF Auto-Regenerativo</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live Stats Strip -->
+  <section class="stats-strip">
+    <div class="content-wrapper">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-value" data-counter="99.2">99.2%</span>
+          <span class="stat-title">Defeitos de Verniz Eliminados</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value" data-counter="9">9H+</span>
+          <span class="stat-title">Dureza Molecular Cerâmica</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value" data-counter="10">10 Anos</span>
+          <span class="stat-title">Garantia PPF contra Amarelamento</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value" data-counter="850">850+</span>
+          <span class="stat-title">Supercarros e Projetos Atendidos</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section: Minimal text, strong visuals from the BMW video -->
+  <section class="section-services" id="services">
+    <div class="content-wrapper">
+      <div class="section-header">
+        <span class="section-tag">PORTFÓLIO DE ALTA PRECISÃO</span>
+        <h2 class="section-title">Engenharia Estética Sem Concessões.</h2>
+        <p class="section-description">
+          Utilizamos tecnologia alemã, micropolidores roto-orbitais e compostos nanométricos para atingir reflexo absoluto e preservação impecável.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 1: Correção de Pintura -->
+        <article class="service-card reveal-card">
+          <div class="service-media">
+            <img src="assets/bmw-front.jpg" alt="Correção e Nivelamento de Pintura BMW M3" loading="lazy">
+            <div class="service-media-overlay"></div>
+            <span class="service-badge">Stage 1 a 3</span>
+          </div>
+          <div class="service-info">
+            <div class="service-index">01 / CORREÇÃO ÓPTICA</div>
+            <h3 class="service-name">Polimento Técnico & Nivelamento</h3>
+            <p class="service-summary">
+              Restauração cirúrgica do verniz. Eliminação total de hologramas, swirls e micro-riscos com medição micrométrica computadorizada.
+            </p>
+            <div class="service-tags">
+              <span>Zero Hologramas</span>
+              <span>Medição de Verniz</span>
+              <span>Reflexo 100%</span>
+            </div>
+            <a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20servi%C3%A7o%20de%20Corre%C3%A7%C3%A3o%20de%20Pintura." 
+               target="_blank" 
+               class="service-cta">
+              <span>Consultar Tratamento</span>
+              <span class="arrow">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Service 2: Vitrificação Cerâmica & Grafeno -->
+        <article class="service-card reveal-card">
+          <div class="service-media">
+            <img src="assets/bmw-side.jpg" alt="Vitrificação Cerâmica e Grafeno BMW M3" loading="lazy">
+            <div class="service-media-overlay"></div>
+            <span class="service-badge">Dureza 9H</span>
+          </div>
+          <div class="service-info">
+            <div class="service-index">02 / BLINDAGEM MOLECULAR</div>
+            <h3 class="service-name">Ceramic Coating & Grafeno</h3>
+            <p class="service-summary">
+              Escudo nanotecnológico ultra-hidrofóbico. Proteção extrema contra raios UV, seiva de árvores e intempéries, gerando toque aveludado e brilho espelhado.
+            </p>
+            <div class="service-tags">
+              <span>Efeito Lótus</span>
+              <span>Proteção UV 5 Anos</span>
+              <span>Toque de Seda</span>
+            </div>
+            <a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20a%20Vitifica%C3%A7%C3%A3o%20Cer%C3%A2mica." 
+               target="_blank" 
+               class="service-cta">
+              <span>Consultar Tratamento</span>
+              <span class="arrow">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Service 3: PPF - Paint Protection Film -->
+        <article class="service-card reveal-card">
+          <div class="service-media">
+            <img src="assets/bmw-rear.jpg" alt="PPF Paint Protection Film BMW M3 Traseira" loading="lazy">
+            <div class="service-media-overlay"></div>
+            <span class="service-badge">Self-Healing</span>
+          </div>
+          <div class="service-info">
+            <div class="service-index">03 / PROTEÇÃO FÍSICA TOTAL</div>
+            <h3 class="service-name">PPF Paint Protection Film</h3>
+            <p class="service-summary">
+              Película de poliuretano auto-regenerativa com memória térmica. Defesa contra impactos de pedriscos em rodovias, riscos de chaves e raspões acidentais.
+            </p>
+            <div class="service-tags">
+              <span>Auto-Cura Térmica</span>
+              <span>Corte Computadorizado</span>
+              <span>Transparência Pura</span>
+            </div>
+            <a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%20aplica%C3%A7%C3%A3o%20de%20PPF." 
+               target="_blank" 
+               class="service-cta">
+              <span>Consultar Tratamento</span>
+              <span class="arrow">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Service 4: Rodas, Pinças & Componentes -->
+        <article class="service-card reveal-card">
+          <div class="service-media">
+            <div class="dual-crops-grid">
+              <img src="assets/bmw-wheel.jpg" alt="Detalhamento e Vitrificação de Roda e Freio BMW M" class="crop-wheel" loading="lazy">
+              <img src="assets/bmw-headlight.jpg" alt="Polimento e PPF de Farol Laser BMW" class="crop-light" loading="lazy">
+            </div>
+            <div class="service-media-overlay"></div>
+            <span class="service-badge">Térmico 750°C</span>
+          </div>
+          <div class="service-info">
+            <div class="service-index">04 / DETALHES DE ALTA PERFORMANCE</div>
+            <h3 class="service-name">Rodas, Pinças & Faróis Laser</h3>
+            <p class="service-summary">
+              Descontaminação química e vitrificação de alta temperatura para pinças M e rodas esportivas, facilitando a lavagem da fuligem das pastilhas de freio.
+            </p>
+            <div class="service-tags">
+              <span>Anti-Fuligem de Freio</span>
+              <span>Cura Térmica</span>
+              <span>Proteção UV Óptica</span>
+            </div>
+            <a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20tratamento%20de%20rodas%20e%20pin%C3%A7as." 
+               target="_blank" 
+               class="service-cta">
+              <span>Consultar Tratamento</span>
+              <span class="arrow">→</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Before & After Paint Correction Experience -->
+  <section class="section-comparison" id="comparison">
+    <div class="content-wrapper">
+      <div class="section-header text-center">
+        <span class="section-tag">SIMULADOR DE TRANSFORMAÇÃO</span>
+        <h2 class="section-title">O Efeito do Espelhamento Óptico.</h2>
+        <p class="section-description">
+          Arraste o cursor para inspecionar o contraste entre a pintura com marcas circulares e a perfeição cirúrgica do polimento técnico Apex.
+        </p>
+      </div>
+
+      <div class="comparison-container" id="comparisonSlider">
+        <!-- Before Layer (Left / Swirls & Oxidation Simulation) -->
+        <div class="comparison-layer layer-before">
+          <img src="assets/bmw-front.jpg" alt="Antes da correção de pintura" class="comp-img">
+          <div class="swirl-overlay" aria-hidden="true"></div>
+          <span class="comp-label label-before">Antes: Opacidade & Swirls</span>
+        </div>
+
+        <!-- After Layer (Right / Clipped Mirror Finish) -->
+        <div class="comparison-layer layer-after" id="afterLayer">
+          <img src="assets/bmw-front.jpg" alt="Após o espelhamento cerâmico Apex" class="comp-img">
+          <div class="gloss-reflection-layer" aria-hidden="true"></div>
+          <span class="comp-label label-after">Apex: Brilho Líquido & Proteção</span>
+        </div>
+
+        <!-- Drag Divider Line & Handle -->
+        <div class="comparison-handle" id="sliderHandle">
+          <div class="handle-line"></div>
+          <div class="handle-thumb">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20">
+              <path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/>
+            </svg>
+          </div>
+          <div class="handle-line"></div>
+        </div>
+      </div>
+      
+      <div class="comparison-instruction">
+        <span class="instruction-dot"></span> Arraste lateralmente ou clique para comparar
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Precision Protocol (4 Steps) -->
+  <section class="section-protocol" id="protocol">
+    <div class="content-wrapper">
+      <div class="section-header">
+        <span class="section-tag">METODOLOGIA RIGOROSA</span>
+        <h2 class="section-title">O Protocolo de 4 Fases Apex.</h2>
+      </div>
+
+      <div class="protocol-grid">
+        <div class="protocol-step">
+          <div class="step-num">01</div>
+          <div class="step-line"></div>
+          <h4 class="step-title">Inspeção & Mapeamento</h4>
+          <p class="step-desc">
+            Medição ultrassônica da espessura do verniz em micrômetros (µm) em cada painel para assegurar a integridade estrutural.
+          </p>
+        </div>
+
+        <div class="protocol-step">
+          <div class="step-num">02</div>
+          <div class="step-line"></div>
+          <h4 class="step-title">Descontaminação</h4>
+          <p class="step-desc">
+            Banho químico de pH neutro, dissolução de contaminações ferrosas das pastilhas e passagem delicada de clay bar purificadora.
+          </p>
+        </div>
+
+        <div class="protocol-step">
+          <div class="step-num">03</div>
+          <div class="step-line"></div>
+          <h4 class="step-title">Correção Óptica</h4>
+          <p class="step-desc">
+            Corte cirúrgico, refino e lustro com boinas de lã e espuma híbrida alemã sob iluminação de inspeção Scangrip CRI 96+.
+          </p>
+        </div>
+
+        <div class="protocol-step">
+          <div class="step-num">04</div>
+          <div class="step-line"></div>
+          <h4 class="step-title">Cura Nanotecnológica</h4>
+          <p class="step-desc">
+            Aplicação do revestimento cerâmico e cura assistida por lâmpadas de ondas curtas infravermelhas em temperatura constante.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Project Cost Estimator & Direct WhatsApp Builder -->
+  <section class="section-quote" id="orcamento">
+    <div class="content-wrapper">
+      <div class="quote-card">
+        <div class="quote-header">
+          <span class="section-tag">ATENDIMENTO PERSONALIZADO</span>
+          <h2 class="quote-title">Monte o Projeto para o Seu Veículo.</h2>
+          <p class="quote-subtitle">
+            Selecione a categoria e o nível de proteção desejado para receber um direcionamento sob medida direto no WhatsApp.
+          </p>
+        </div>
+
+        <div class="calculator-form">
+          <div class="form-group">
+            <label class="form-label">1. Categoria do Veículo</label>
+            <div class="pill-selector" id="vehicleSelector">
+              <button type="button" class="pill-btn active" data-vehicle="Sedan / Coupe Esportivo (Ex: BMW M3)">Sedan / Coupé Esportivo</button>
+              <button type="button" class="pill-btn" data-vehicle="SUV de Luxo (Ex: BMW X5 / Porsche Macan)">SUV Premium</button>
+              <button type="button" class="pill-btn" data-vehicle="Supercarro / Hiperesportivo (Ex: 911 GT3 / Ferrari)">Supercarro / Exótico</button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">2. Tratamento Principal</label>
+            <div class="pill-selector" id="treatmentSelector">
+              <button type="button" class="pill-btn active" data-treatment="Vitrificação Cerâmica 9H + Correção de Pintura">Cerâmica 9H + Polimento</button>
+              <button type="button" class="pill-btn" data-treatment="PPF Frontal (Frente Completa) + Cerâmica">PPF Frontal + Coating</button>
+              <button type="button" class="pill-btn" data-treatment="PPF Full Body (Veículo Completo)">PPF Full Body (100%)</button>
+              <button type="button" class="pill-btn" data-treatment="Correção de Pintura Stage 3 (Restauração)">Correção Stage 3</button>
+            </div>
+          </div>
+
+          <div class="quote-cta-wrapper">
+            <button type="button" id="btnSendQuoteWhatsapp" class="btn-primary-red btn-quote">
+              <svg class="icon-btn-whatsapp" viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.007c.106.005.249-.04.39.299.144.347.491 1.2.534 1.288.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.353.101.173.45 1.411 1.633 2.164.385.245.708.347.953.426.245.079.467.068.643.043.227-.033.723-.296.824-.582.101-.286.101-.531.072-.582-.029-.051-.116-.087-.245-.152z"/>
+              </svg>
+              <span>Conversar com Detalheiro Especialista</span>
+            </button>
+            <span class="response-time">Atendimento ágil em menos de 10 minutos em horário comercial</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Atelier Contact & Location Section -->
+  <footer class="footer-atelier" id="contact">
+    <div class="content-wrapper">
+      <div class="footer-top-grid">
+        <div class="footer-brand">
+          <a href="#" class="brand-logo">
+            <span class="logo-mark">▲</span>
+            <span class="logo-text">APEX<span class="accent-dot">AUTO</span></span>
+          </a>
+          <p class="brand-bio">
+            Atelier de estética automotiva de alto padrão. Cuidamos do seu veículo com o mesmo rigor de engenharia com que ele foi concebido.
+          </p>
+          <div class="security-badges">
+            <span class="badge-tag">Membro IDA Certified</span>
+            <span class="badge-tag">Aplicador Oficial Gyeon & Stek</span>
+          </div>
+        </div>
+
+        <div class="footer-contact-info">
+          <h4 class="footer-heading">Localização & Atelier</h4>
+          <p class="contact-line">Av. das Nações Unidas, 14.401 - Brooklin</p>
+          <p class="contact-line">São Paulo - SP | Estúdio Climatizado com Iluminação 5500K</p>
+          <p class="contact-hours">Segunda a Sábado, das 08h às 19h (Atendimento com Hora Marcada)</p>
+        </div>
+
+        <div class="footer-direct">
+          <h4 class="footer-heading">Canais Diretos</h4>
+          <a href="https://wa.me/5511999999999" target="_blank" class="direct-link-wa">
+            <span class="wa-dot"></span> WhatsApp: +55 (11) 99999-9999
+          </a>
+          <span class="concierge-tag">Serviço de Guincho Fechado / Concierge Disponível</span>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <p>© 2026 APEX AUTO Detailing & Protection. Todos os direitos reservados.</p>
+        <div class="footer-legal">
+          <span>Privacidade</span>
+          <span>Termos de Garantia</span>
+          <span>Certificações</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Sticky WhatsApp Button -->
+  <aside class="floating-whatsapp-container">
+    <a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20estou%20no%20site%20da%20Apex%20Auto%20e%20gostaria%20de%20um%20atendimento%20r%C3%A1pido." 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       class="floating-whatsapp-btn"
+       aria-label="Abrir WhatsApp para atendimento imediato">
+      <div class="whatsapp-glow"></div>
+      <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" width="30" height="30">
+        <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.007c.106.005.249-.04.39.299.144.347.491 1.2.534 1.288.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.353.101.173.45 1.411 1.633 2.164.385.245.708.347.953.426.245.079.467.068.643.043.227-.033.723-.296.824-.582.101-.286.101-.531.072-.582-.029-.051-.116-.087-.245-.152z"/>
+      </svg>
+      <span class="floating-tooltip">Falar no WhatsApp</span>
+    </a>
+  </aside>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
